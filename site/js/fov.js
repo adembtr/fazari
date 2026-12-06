@@ -9,7 +9,7 @@
 // In-browser engine: the north-up grid of sky.html (sky.js fovDeg); phones stop at 0.3 (memory).
 // The quick preview keeps its small 0.1 deg field in both engines.
 //
-// The estimate follows timing runs on the team's computer (14 November 2026, home connection):
+// The estimate follows timing runs on the developer's computer (14 November 2026, home connection):
 //   local, 0.2 deg (default), all exposures per season and bin (cap 30, from 15 November): 192 MB for 110 images,
 //     full result in 102 s (download 74 s, blink.py 27 s; fresh point RA 335.0 Dec -12.0, nothing cached, 15 Nov 00:00);
 //   the width scaling comes from two runs with the old cap 6 (sparse VARIANCE/ZODI reader):

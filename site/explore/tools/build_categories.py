@@ -385,7 +385,7 @@ out = dict(
            "Gaia DR3 (pipeline/targets.json) and astropy."),
     generated=TODAY,
     ai_disclosure=("The script that builds this file and its descriptive text were written with help from Anthropic's "
-                   "Claude (Claude Code) and checked by Team Fazari; positions and motions come from SIMBAD (CDS) and "
+                   "Claude (Claude Code) and checked by Adem Batur; positions and motions come from SIMBAD (CDS) and "
                    "Gaia DR3, not from an AI model."),
     categories=cats)
 add_tr(cats)                                     # Turkish fields from categories_tr.json

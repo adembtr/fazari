@@ -452,7 +452,7 @@ async function makePdf() {
     { s: T("cp.pdf.link", "Permanent link (opens this point with the same settings):"), size: 8.2, bold: true, color: MUT },
     { s: link, size: 8.2, color: "#1d4ed8", link: true },
     { s: T("cp.pdf.credits", "Data: SPHEREx images from the NASA/IPAC Infrared Science Archive (IRSA); star positions and motions from ESA Gaia DR3 (ESA/Gaia/DPAC). Fazari, NASA Space Apps Challenge 2026; not endorsed by NASA."), size: 7.6, color: MUT },
-    { s: plainText(T("pg.ai", "<b>Use of AI</b>: the code and text of this site were written with help from Anthropic's Claude (Claude Code). Team Fazari designed the project and checked and tested the results. The sky images and measurements come from the data sources credited here, not from an AI model.")), size: 7.2, color: MUT },
+    { s: plainText(T("pg.ai", "<b>Use of AI</b>: the code and text of this site were written with help from Anthropic's Claude (Claude Code). Adem Batur designed the project and checked and tested the results. The sky images and measurements come from the data sources credited here, not from an AI model.")), size: 7.2, color: MUT },
   ];
   const footH = foot.reduce((a, f) => a + P.wrap(f.s, f.size, CW, f.bold).length * f.size * 1.3 + 3, 0);
   const footY = d.h - 26 - footH;

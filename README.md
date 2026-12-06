@@ -7,7 +7,7 @@
 | AI tool | Used for | Not used for |
 |---|---|---|
 | Claude Code (Anthropic; Claude Opus 5.5, Claude Sonnet 5.5 and Claude Fable 5.2 models) | Writing code, tests and documentation; code review; research notes | Sky images and measurements: these are computed from NASA SPHEREx data by the code |
-| Google Gemini | The team logo image (not in this repository; every copy shown is visibly labelled as AI-generated: a watermark on the project-page image, a caption on the slides) | Anything in this repository or on the site |
+| Google Gemini | The logo image (not in this repository; every copy shown is visibly labelled as AI-generated: a watermark on the project-page image, a caption on the slides) | Anything in this repository or on the site |
 
 Details: [Use of AI](#use-of-ai).
 
@@ -106,7 +106,7 @@ clicked point. `site/js/app.js` is the page: it resolves the input, looks the po
 The five challenge targets are shown from precomputed pipeline results (`site/data/<target>/`). The browser
 engine does not run the candidate finder, the quick decision or the finds list.
 
-**Local Python engine (`local/serve.py`, on the team's computer, bound to 127.0.0.1).** It serves `site/` and a
+**Local Python engine (`local/serve.py`, on the developer's computer, bound to 127.0.0.1).** It serves `site/` and a
 small job API. The explorer uses it only when the page is opened from that computer and `/api/health` answers;
 otherwise it uses the browser engine. It adds:
 
@@ -425,7 +425,7 @@ This publication makes use of data products from the Spectro-Photometer for the 
 
 This work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC).
 
-This is a hackathon project by Team Fazari. It is not endorsed by NASA or ESA.
+This is a hackathon project by Adem Batur. It is not endorsed by NASA or ESA.
 
 ## References
 
@@ -517,7 +517,7 @@ Python (astropy, reproject, NumPy, SciPy, Matplotlib, Pillow), uv, HTML, CSS, Ja
 
 ## Use of AI
 
-Code and documentation in this repository were written with help from Anthropic's Claude (Claude Code). Commits made with AI help carry a `Co-Authored-By: Claude` trailer. Team Fazari designed the project and checked and tested the results.
+Code and documentation in this repository were written with help from Anthropic's Claude (Claude Code). Commits made with AI help carry a `Co-Authored-By: Claude` trailer. Adem Batur designed the project and checked and tested the results.
 
 The same note is on the site (Credits panel and page footers), and every result file
 (`site/data/*/meta.json`, `site/data/categories.json`, new local-engine jobs) carries an
@@ -529,4 +529,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-Team Fazari — Sakarya, Türkiye
+Adem Batur — Sakarya, Türkiye

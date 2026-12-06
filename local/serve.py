@@ -73,7 +73,7 @@ LANES = ("full", "preview", "post")   # post: the post-steps of a finished full 
 MODES = {"full": "full", "preview": "preview", "quick": "quick"}
 SMALL_MODES = {"preview": "-pv", "quick": "-qd"}   # preview-lane jobs: one id per point (bins/cap/size do not apply)
 EST_QUICK_S = 45.0                # a whole quick decision (all exposures, small boxes)
-# rough durations for the queue estimate (seconds; measured on the team's computer)
+# rough durations for the queue estimate (seconds; measured on the developer's computer)
 EST_PREVIEW_S = 12.0              # a whole preview
 EST_FULL_S = 300.0                # a full job before its image count is known
 EST_READ_S_PER_IMAGE = 0.1        # blink.py: reading and aligning one exposure
